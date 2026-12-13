@@ -1,6 +1,6 @@
 You can download the image from here:
 
-Image updated 05.11.2026
+Image updated 12.12.2026
 
 https://sourceforge.net/projects/gentoo-kvm-proxmox-image/files/
 

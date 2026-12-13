@@ -1,5 +1,10 @@
-Gentoo KVM-Proxmox Image
-========================
+<div align='center'>
+  <a href='https://github.com/boospy/Gentoo-KVM-Proxmox-Image' target='_blank' rel='noopener noreferrer'>
+    <img src='https://github.com/boospy/Gentoo-KVM-Proxmox-Image/blob/main/gentoo.png?raw=true' alt='Logo' width='80' height='80'/>
+  </a>
+
+  <h1>Gentoo KVM-Proxmox Image</h1>
+</div>
 
 **You would like to show your appreciation for our help 8-o. Gladly. We thank you for your donation! ;)**
 
